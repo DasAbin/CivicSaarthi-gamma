@@ -1,0 +1,107 @@
+# ============================================
+# CivicSaarthi - GitHub Repository
+# ============================================
+
+# ==== Python ====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==== Node.js / Frontend ====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+dist-ssr/
+*.local
+.npm
+.eslintcache
+
+# ==== Environment Variables (CRITICAL - DO NOT COMMIT) ====
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.env
+
+# ==== IDE / Editor ====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# ==== Data & Uploads (Keep structure, ignore files) ====
+civic-saarthi/backend/data/uploads/*
+!civic-saarthi/backend/data/uploads/.gitkeep
+civic-saarthi/backend/data/cache/*
+!civic-saarthi/backend/data/cache/.gitkeep
+civic-saarthi/backend/data/index/*
+!civic-saarthi/backend/data/index/.gitkeep
+
+# ==== Model Files (Large files) ====
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.safetensors
+models/
+checkpoints/
+
+# ==== Logs ====
+*.log
+logs/
+*.log.*
+
+# ==== OS ====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ==== Temporary Files ====
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*~
+
+# ==== Jupyter Notebooks ====
+.ipynb_checkpoints/
+*.ipynb
+
+# ==== Coverage Reports ====
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==== Build Artifacts ====
+*.pyc
+*.pyo
+*.pyd
+.Python

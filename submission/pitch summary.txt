@@ -1,0 +1,2 @@
+CivicSaarthi is a multilingual, voice-first AI assistant that simplifies government schemes, forms, and public documents. It enables any citizen—including rural or low-literacy users—to understand, check eligibility, and access public resources in seconds. Built using FastAPI, FAISS, Groq Llama3, AWS Transcribe, AWS Polly, OCR, and a production-grade React UI.
+
